@@ -1,5 +1,3 @@
-Welcome to the pdappend wiki!
-
 # Installing `pdappend`
 
 `pip install pdappend`
