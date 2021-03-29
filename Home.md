@@ -1,8 +1,8 @@
-# Installing `pdappend`
+## Installing `pdappend`
 
 `pip install pdappend`
 
-# Using `pdappend`
+## Using `pdappend`
 
 Append specific files
 
@@ -16,13 +16,13 @@ Append all `pdappend`-compatible files in your directory
 
 `pdappend .`
 
-# Supported file types
+## Supported file types
 
 - csv
 - xls
 - xlsx: [Not supported in Python 3.6 environments](https://groups.google.com/g/python-excel/c/IRa8IWq_4zk/m/Af8-hrRnAgAJ?pli=1) (downgrade to `xlrd 1.2.0` or convert to `.xls`)
 
-# More
+## More
 
 - [Flags](https://github.com/cnpls/pdappend/wiki/Command-line-flags)
 - [.pdappend file](https://github.com/cnpls/pdappend/wiki/.pdappend-config-file)
