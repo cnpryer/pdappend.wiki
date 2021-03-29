@@ -1,4 +1,4 @@
-# Flags
+## Flags
 
 You can use flags with `pdappend` from the command line.
 
