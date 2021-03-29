@@ -1,6 +1,6 @@
 Welcome to the pdappend wiki!
 
-# Installation
+# Installing `pdappend`
 
 `pip install pdappend`
 
