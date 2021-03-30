@@ -9,3 +9,4 @@ You can use flags with `pdappend` from the command line.
 - `--excel-header-row`: specify the column row in excel files (default is `None`)
 - `--csv-header-row`: specify the column row in csv files (default is `None`)
 - `--save-as`: specify the file type for the appended result (default is `"csv"`; `"csv"`, `"xls"`, `"xlsx"`, `"excel"`)
+- `--show`: used to show files being appended (no value needed, just add `--show`)
