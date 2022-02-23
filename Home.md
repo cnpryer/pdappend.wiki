@@ -4,7 +4,7 @@
 
 ## Using `pdappend`
 
-Append specific files
+Append specific files (`venv` or similar env required)
 
 `pdappend file1.csv file2.csv file3.csv`
 
