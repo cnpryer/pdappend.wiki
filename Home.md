@@ -1,6 +1,6 @@
 ## Installing `pdappend`
 
-`pip install pdappend`
+`pip install pdappend` to your virtual environment.
 
 ## Using `pdappend`
 
